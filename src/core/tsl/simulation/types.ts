@@ -21,6 +21,7 @@ export interface FluidSimulationOptions {
   splatForce?: number
   baseDelta?: number
   dyeDissipation?: number
+  enableDye?: boolean
   enableVorticity?: boolean
   bfecc?: boolean
   reflectWalls?: boolean

@@ -491,6 +491,7 @@ export class WGSLFluidSimulation implements IFluidSimulation {
     this.splatRadius = options.splatRadius ?? 0.00042
     this.splatForce = options.splatForce ?? 6
     this.baseDelta = options.baseDelta ?? 1 / 60
+    this.enableDye = options.enableDye ?? false
     this.enableVorticity = options.enableVorticity ?? false
     this.bfecc = options.bfecc ?? true
     this.reflectWalls = options.reflectWalls ?? true
